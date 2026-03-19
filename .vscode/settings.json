@@ -1,0 +1,33 @@
+{
+  // Python interpreter (uv virtualenv)
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+
+  // Ruff : linter + formatter (remplace flake8, isort, black)
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+
+  // Mypy pour les types
+  "mypy-type-checker.importStrategy": "fromEnvironment",
+
+  // Tests avec pytest
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["--no-cov"],
+  "python.testing.unittestEnabled": false,
+
+  // Django templates
+  "files.associations": {
+    "**/*.html": "django-html",
+    "**/templates/**/*.html": "django-html"
+  },
+
+  // Emmet dans les templates Django
+  "emmet.includeLanguages": {
+    "django-html": "html"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "charliermarsh.ruff",
+    "batisteo.vscode-django",
+    "thebarkman.vscode-djaneiro",
+    "littlefoxteam.vscode-python-test-adapter",
+    "ms-python.mypy-type-checker",
+    "tamasfe.even-better-toml",
+    "yzhang.markdown-all-in-one"
+  ]
+}
