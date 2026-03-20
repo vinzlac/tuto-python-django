@@ -58,3 +58,5 @@ Les nouvelles apps Django créées avec `startapp` doivent être ajoutées dans 
 - **Ruff** remplace black + flake8 + isort. Règles actives : `E, F, I, N, UP` (pycodestyle, pyflakes, isort, naming, pyupgrade).
 - **mypy** en mode `strict` avec le plugin `mypy_django_plugin` — tous les fichiers doivent avoir des type hints complets.
 - La couverture de code est configurée à 80% minimum (`--cov-fail-under=80`). Pour itérer vite sur un exercice, passer `--no-cov`.
+- Les artefacts **`.coverage`**, **`.coverage.*`** et **`htmlcov/`** sont dans `.gitignore`. Si un fichier était déjà versionné, utiliser `git rm --cached <fichier>`.
+- Git (couverture, `.gitignore`, **Conventional Commits**) : `docs/git.md`.
