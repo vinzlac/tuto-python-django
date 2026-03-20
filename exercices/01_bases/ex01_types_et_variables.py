@@ -10,16 +10,16 @@ Pour un dev Java/TypeScript :
 # --- À compléter ---
 
 # 1. Créez une variable `nom` de type str
-nom: str = ""  # remplacez "" par votre prénom
+nom: str = "John"  # remplacez "" par votre prénom
 
 # 2. Créez une variable `age` de type int
-age: int = 0  # remplacez 0 par votre âge
+age: int = 20  # remplacez 0 par votre âge
 
 # 3. Créez un dict (≈ Map<String, Any> en Java) avec vos infos
-profil: dict[str, str | int] = {}  # à remplir
+profil: dict[str, str | int] = {"nom": "John", "age": 20}  # à remplir
 
 # 4. Affichez une f-string (≈ template literals JS : `${var}`)
-# print(f"Bonjour {nom}, tu as {age} ans")
+print(f"Bonjour {nom}, tu as {age} ans")
 
 
 # --- Tests ---

@@ -66,6 +66,25 @@ uv run pytest exercices/01_bases/ex01_types_et_variables.py -v
 uv run pytest exercices/
 ```
 
+### Fichiers générés par la couverture
+
+Quand pytest mesure la couverture (config par défaut du projet), **Coverage.py** crée notamment :
+
+| Fichier / dossier | Rôle |
+|-------------------|------|
+| **`.coverage`** | Données brutes (binaire / base interne) : quelles lignes ont été exécutées. Ce n’est pas un rapport lisible. |
+| **`htmlcov/`** | Rapport HTML (si tu lances pytest avec `--cov-report=html`). |
+
+Ces artefacts sont listés dans **`.gitignore`** pour ne pas les versionner.
+
+**Si `.coverage` apparaît encore dans Git** alors qu’il est dans `.gitignore` : le fichier a probablement été **commité avant** l’entrée au `.gitignore`. Git continue de suivre les fichiers déjà trackés ; il faut le retirer de l’index (le fichier reste sur le disque) :
+
+```bash
+git rm --cached .coverage
+```
+
+Puis committer ce changement avec le reste.
+
 ## Commandes Django
 
 ```bash
