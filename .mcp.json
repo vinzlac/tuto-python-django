@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pypi": {
+      "args": [
+        "pypi-query-mcp-server"
+      ],
+      "command": "uvx",
+      "env": {},
+      "type": "stdio"
+    }
+  }
+}
